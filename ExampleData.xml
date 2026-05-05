@@ -1,0 +1,2413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Regions>
+  <Region id="1" name="Region 1">
+    <Device id="R1-D001">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D001-I01" Severity="Low"/>
+        <Incident id="R1-D001-I02" Severity="Medium"/>
+        <Incident id="R1-D001-I03" Severity="High"/>
+        <Incident id="R1-D001-I04" Severity="Low"/>
+        <Incident id="R1-D001-I05" Severity="Medium"/>
+        <Incident id="R1-D001-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D002">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D002-I01" Severity="Medium"/>
+        <Incident id="R1-D002-I02" Severity="High"/>
+        <Incident id="R1-D002-I03" Severity="Low"/>
+        <Incident id="R1-D002-I04" Severity="Medium"/>
+        <Incident id="R1-D002-I05" Severity="High"/>
+        <Incident id="R1-D002-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D003">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D003-I01" Severity="High"/>
+        <Incident id="R1-D003-I02" Severity="Low"/>
+        <Incident id="R1-D003-I03" Severity="Medium"/>
+        <Incident id="R1-D003-I04" Severity="High"/>
+        <Incident id="R1-D003-I05" Severity="Low"/>
+        <Incident id="R1-D003-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D004">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D004-I01" Severity="Low"/>
+        <Incident id="R1-D004-I02" Severity="Medium"/>
+        <Incident id="R1-D004-I03" Severity="High"/>
+        <Incident id="R1-D004-I04" Severity="Low"/>
+        <Incident id="R1-D004-I05" Severity="Medium"/>
+        <Incident id="R1-D004-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D005">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D005-I01" Severity="Medium"/>
+        <Incident id="R1-D005-I02" Severity="High"/>
+        <Incident id="R1-D005-I03" Severity="Low"/>
+        <Incident id="R1-D005-I04" Severity="Medium"/>
+        <Incident id="R1-D005-I05" Severity="High"/>
+        <Incident id="R1-D005-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D006">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D006-I01" Severity="High"/>
+        <Incident id="R1-D006-I02" Severity="Low"/>
+        <Incident id="R1-D006-I03" Severity="Medium"/>
+        <Incident id="R1-D006-I04" Severity="High"/>
+        <Incident id="R1-D006-I05" Severity="Low"/>
+        <Incident id="R1-D006-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D007">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D007-I01" Severity="Low"/>
+        <Incident id="R1-D007-I02" Severity="Medium"/>
+        <Incident id="R1-D007-I03" Severity="High"/>
+        <Incident id="R1-D007-I04" Severity="Low"/>
+        <Incident id="R1-D007-I05" Severity="Medium"/>
+        <Incident id="R1-D007-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D008">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D008-I01" Severity="Medium"/>
+        <Incident id="R1-D008-I02" Severity="High"/>
+        <Incident id="R1-D008-I03" Severity="Low"/>
+        <Incident id="R1-D008-I04" Severity="Medium"/>
+        <Incident id="R1-D008-I05" Severity="High"/>
+        <Incident id="R1-D008-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D009">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D009-I01" Severity="High"/>
+        <Incident id="R1-D009-I02" Severity="Low"/>
+        <Incident id="R1-D009-I03" Severity="Medium"/>
+        <Incident id="R1-D009-I04" Severity="High"/>
+        <Incident id="R1-D009-I05" Severity="Low"/>
+        <Incident id="R1-D009-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D010">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D010-I01" Severity="Low"/>
+        <Incident id="R1-D010-I02" Severity="Medium"/>
+        <Incident id="R1-D010-I03" Severity="High"/>
+        <Incident id="R1-D010-I04" Severity="Low"/>
+        <Incident id="R1-D010-I05" Severity="Medium"/>
+        <Incident id="R1-D010-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D011">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D011-I01" Severity="Medium"/>
+        <Incident id="R1-D011-I02" Severity="High"/>
+        <Incident id="R1-D011-I03" Severity="Low"/>
+        <Incident id="R1-D011-I04" Severity="Medium"/>
+        <Incident id="R1-D011-I05" Severity="High"/>
+        <Incident id="R1-D011-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D012">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D012-I01" Severity="High"/>
+        <Incident id="R1-D012-I02" Severity="Low"/>
+        <Incident id="R1-D012-I03" Severity="Medium"/>
+        <Incident id="R1-D012-I04" Severity="High"/>
+        <Incident id="R1-D012-I05" Severity="Low"/>
+        <Incident id="R1-D012-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D013">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D013-I01" Severity="Low"/>
+        <Incident id="R1-D013-I02" Severity="Medium"/>
+        <Incident id="R1-D013-I03" Severity="High"/>
+        <Incident id="R1-D013-I04" Severity="Low"/>
+        <Incident id="R1-D013-I05" Severity="Medium"/>
+        <Incident id="R1-D013-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D014">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D014-I01" Severity="Medium"/>
+        <Incident id="R1-D014-I02" Severity="High"/>
+        <Incident id="R1-D014-I03" Severity="Low"/>
+        <Incident id="R1-D014-I04" Severity="Medium"/>
+        <Incident id="R1-D014-I05" Severity="High"/>
+        <Incident id="R1-D014-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D015">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D015-I01" Severity="High"/>
+        <Incident id="R1-D015-I02" Severity="Low"/>
+        <Incident id="R1-D015-I03" Severity="Medium"/>
+        <Incident id="R1-D015-I04" Severity="High"/>
+        <Incident id="R1-D015-I05" Severity="Low"/>
+        <Incident id="R1-D015-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D016">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D016-I01" Severity="Low"/>
+        <Incident id="R1-D016-I02" Severity="Medium"/>
+        <Incident id="R1-D016-I03" Severity="High"/>
+        <Incident id="R1-D016-I04" Severity="Low"/>
+        <Incident id="R1-D016-I05" Severity="Medium"/>
+        <Incident id="R1-D016-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D017">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D017-I01" Severity="Medium"/>
+        <Incident id="R1-D017-I02" Severity="High"/>
+        <Incident id="R1-D017-I03" Severity="Low"/>
+        <Incident id="R1-D017-I04" Severity="Medium"/>
+        <Incident id="R1-D017-I05" Severity="High"/>
+        <Incident id="R1-D017-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D018">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D018-I01" Severity="High"/>
+        <Incident id="R1-D018-I02" Severity="Low"/>
+        <Incident id="R1-D018-I03" Severity="Medium"/>
+        <Incident id="R1-D018-I04" Severity="High"/>
+        <Incident id="R1-D018-I05" Severity="Low"/>
+        <Incident id="R1-D018-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D019">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D019-I01" Severity="Low"/>
+        <Incident id="R1-D019-I02" Severity="Medium"/>
+        <Incident id="R1-D019-I03" Severity="High"/>
+        <Incident id="R1-D019-I04" Severity="Low"/>
+        <Incident id="R1-D019-I05" Severity="Medium"/>
+        <Incident id="R1-D019-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D020">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D020-I01" Severity="Medium"/>
+        <Incident id="R1-D020-I02" Severity="High"/>
+        <Incident id="R1-D020-I03" Severity="Low"/>
+        <Incident id="R1-D020-I04" Severity="Medium"/>
+        <Incident id="R1-D020-I05" Severity="High"/>
+        <Incident id="R1-D020-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D021">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D021-I01" Severity="High"/>
+        <Incident id="R1-D021-I02" Severity="Low"/>
+        <Incident id="R1-D021-I03" Severity="Medium"/>
+        <Incident id="R1-D021-I04" Severity="High"/>
+        <Incident id="R1-D021-I05" Severity="Low"/>
+        <Incident id="R1-D021-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D022">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D022-I01" Severity="Low"/>
+        <Incident id="R1-D022-I02" Severity="Medium"/>
+        <Incident id="R1-D022-I03" Severity="High"/>
+        <Incident id="R1-D022-I04" Severity="Low"/>
+        <Incident id="R1-D022-I05" Severity="Medium"/>
+        <Incident id="R1-D022-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D023">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D023-I01" Severity="Medium"/>
+        <Incident id="R1-D023-I02" Severity="High"/>
+        <Incident id="R1-D023-I03" Severity="Low"/>
+        <Incident id="R1-D023-I04" Severity="Medium"/>
+        <Incident id="R1-D023-I05" Severity="High"/>
+        <Incident id="R1-D023-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D024">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D024-I01" Severity="High"/>
+        <Incident id="R1-D024-I02" Severity="Low"/>
+        <Incident id="R1-D024-I03" Severity="Medium"/>
+        <Incident id="R1-D024-I04" Severity="High"/>
+        <Incident id="R1-D024-I05" Severity="Low"/>
+        <Incident id="R1-D024-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D025">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D025-I01" Severity="Low"/>
+        <Incident id="R1-D025-I02" Severity="Medium"/>
+        <Incident id="R1-D025-I03" Severity="High"/>
+        <Incident id="R1-D025-I04" Severity="Low"/>
+        <Incident id="R1-D025-I05" Severity="Medium"/>
+        <Incident id="R1-D025-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D026">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D026-I01" Severity="Medium"/>
+        <Incident id="R1-D026-I02" Severity="High"/>
+        <Incident id="R1-D026-I03" Severity="Low"/>
+        <Incident id="R1-D026-I04" Severity="Medium"/>
+        <Incident id="R1-D026-I05" Severity="High"/>
+        <Incident id="R1-D026-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D027">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D027-I01" Severity="High"/>
+        <Incident id="R1-D027-I02" Severity="Low"/>
+        <Incident id="R1-D027-I03" Severity="Medium"/>
+        <Incident id="R1-D027-I04" Severity="High"/>
+        <Incident id="R1-D027-I05" Severity="Low"/>
+        <Incident id="R1-D027-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D028">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D028-I01" Severity="Low"/>
+        <Incident id="R1-D028-I02" Severity="Medium"/>
+        <Incident id="R1-D028-I03" Severity="High"/>
+        <Incident id="R1-D028-I04" Severity="Low"/>
+        <Incident id="R1-D028-I05" Severity="Medium"/>
+        <Incident id="R1-D028-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D029">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D029-I01" Severity="Medium"/>
+        <Incident id="R1-D029-I02" Severity="High"/>
+        <Incident id="R1-D029-I03" Severity="Low"/>
+        <Incident id="R1-D029-I04" Severity="Medium"/>
+        <Incident id="R1-D029-I05" Severity="High"/>
+        <Incident id="R1-D029-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D030">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D030-I01" Severity="High"/>
+        <Incident id="R1-D030-I02" Severity="Low"/>
+        <Incident id="R1-D030-I03" Severity="Medium"/>
+        <Incident id="R1-D030-I04" Severity="High"/>
+        <Incident id="R1-D030-I05" Severity="Low"/>
+        <Incident id="R1-D030-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D031">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D031-I01" Severity="Low"/>
+        <Incident id="R1-D031-I02" Severity="Medium"/>
+        <Incident id="R1-D031-I03" Severity="High"/>
+        <Incident id="R1-D031-I04" Severity="Low"/>
+        <Incident id="R1-D031-I05" Severity="Medium"/>
+        <Incident id="R1-D031-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D032">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D032-I01" Severity="Medium"/>
+        <Incident id="R1-D032-I02" Severity="High"/>
+        <Incident id="R1-D032-I03" Severity="Low"/>
+        <Incident id="R1-D032-I04" Severity="Medium"/>
+        <Incident id="R1-D032-I05" Severity="High"/>
+        <Incident id="R1-D032-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D033">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D033-I01" Severity="High"/>
+        <Incident id="R1-D033-I02" Severity="Low"/>
+        <Incident id="R1-D033-I03" Severity="Medium"/>
+        <Incident id="R1-D033-I04" Severity="High"/>
+        <Incident id="R1-D033-I05" Severity="Low"/>
+        <Incident id="R1-D033-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D034">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D034-I01" Severity="Low"/>
+        <Incident id="R1-D034-I02" Severity="Medium"/>
+        <Incident id="R1-D034-I03" Severity="High"/>
+        <Incident id="R1-D034-I04" Severity="Low"/>
+        <Incident id="R1-D034-I05" Severity="Medium"/>
+        <Incident id="R1-D034-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D035">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D035-I01" Severity="Medium"/>
+        <Incident id="R1-D035-I02" Severity="High"/>
+        <Incident id="R1-D035-I03" Severity="Low"/>
+        <Incident id="R1-D035-I04" Severity="Medium"/>
+        <Incident id="R1-D035-I05" Severity="High"/>
+        <Incident id="R1-D035-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D036">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D036-I01" Severity="High"/>
+        <Incident id="R1-D036-I02" Severity="Low"/>
+        <Incident id="R1-D036-I03" Severity="Medium"/>
+        <Incident id="R1-D036-I04" Severity="High"/>
+        <Incident id="R1-D036-I05" Severity="Low"/>
+        <Incident id="R1-D036-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D037">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R1-D037-I01" Severity="Low"/>
+        <Incident id="R1-D037-I02" Severity="Medium"/>
+        <Incident id="R1-D037-I03" Severity="High"/>
+        <Incident id="R1-D037-I04" Severity="Low"/>
+        <Incident id="R1-D037-I05" Severity="Medium"/>
+        <Incident id="R1-D037-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D038">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R1-D038-I01" Severity="Medium"/>
+        <Incident id="R1-D038-I02" Severity="High"/>
+        <Incident id="R1-D038-I03" Severity="Low"/>
+        <Incident id="R1-D038-I04" Severity="Medium"/>
+        <Incident id="R1-D038-I05" Severity="High"/>
+        <Incident id="R1-D038-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D039">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R1-D039-I01" Severity="High"/>
+        <Incident id="R1-D039-I02" Severity="Low"/>
+        <Incident id="R1-D039-I03" Severity="Medium"/>
+        <Incident id="R1-D039-I04" Severity="High"/>
+        <Incident id="R1-D039-I05" Severity="Low"/>
+        <Incident id="R1-D039-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R1-D040">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R1-D040-I01" Severity="Low"/>
+        <Incident id="R1-D040-I02" Severity="Medium"/>
+        <Incident id="R1-D040-I03" Severity="High"/>
+        <Incident id="R1-D040-I04" Severity="Low"/>
+        <Incident id="R1-D040-I05" Severity="Medium"/>
+        <Incident id="R1-D040-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+  </Region>
+  <Region id="2" name="Region 2">
+    <Device id="R2-D001">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D001-I01" Severity="Medium"/>
+        <Incident id="R2-D001-I02" Severity="High"/>
+        <Incident id="R2-D001-I03" Severity="Low"/>
+        <Incident id="R2-D001-I04" Severity="Medium"/>
+        <Incident id="R2-D001-I05" Severity="High"/>
+        <Incident id="R2-D001-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D002">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D002-I01" Severity="High"/>
+        <Incident id="R2-D002-I02" Severity="Low"/>
+        <Incident id="R2-D002-I03" Severity="Medium"/>
+        <Incident id="R2-D002-I04" Severity="High"/>
+        <Incident id="R2-D002-I05" Severity="Low"/>
+        <Incident id="R2-D002-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D003">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D003-I01" Severity="Low"/>
+        <Incident id="R2-D003-I02" Severity="Medium"/>
+        <Incident id="R2-D003-I03" Severity="High"/>
+        <Incident id="R2-D003-I04" Severity="Low"/>
+        <Incident id="R2-D003-I05" Severity="Medium"/>
+        <Incident id="R2-D003-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D004">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D004-I01" Severity="Medium"/>
+        <Incident id="R2-D004-I02" Severity="High"/>
+        <Incident id="R2-D004-I03" Severity="Low"/>
+        <Incident id="R2-D004-I04" Severity="Medium"/>
+        <Incident id="R2-D004-I05" Severity="High"/>
+        <Incident id="R2-D004-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D005">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D005-I01" Severity="High"/>
+        <Incident id="R2-D005-I02" Severity="Low"/>
+        <Incident id="R2-D005-I03" Severity="Medium"/>
+        <Incident id="R2-D005-I04" Severity="High"/>
+        <Incident id="R2-D005-I05" Severity="Low"/>
+        <Incident id="R2-D005-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D006">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D006-I01" Severity="Low"/>
+        <Incident id="R2-D006-I02" Severity="Medium"/>
+        <Incident id="R2-D006-I03" Severity="High"/>
+        <Incident id="R2-D006-I04" Severity="Low"/>
+        <Incident id="R2-D006-I05" Severity="Medium"/>
+        <Incident id="R2-D006-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D007">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D007-I01" Severity="Medium"/>
+        <Incident id="R2-D007-I02" Severity="High"/>
+        <Incident id="R2-D007-I03" Severity="Low"/>
+        <Incident id="R2-D007-I04" Severity="Medium"/>
+        <Incident id="R2-D007-I05" Severity="High"/>
+        <Incident id="R2-D007-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D008">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D008-I01" Severity="High"/>
+        <Incident id="R2-D008-I02" Severity="Low"/>
+        <Incident id="R2-D008-I03" Severity="Medium"/>
+        <Incident id="R2-D008-I04" Severity="High"/>
+        <Incident id="R2-D008-I05" Severity="Low"/>
+        <Incident id="R2-D008-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D009">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D009-I01" Severity="Low"/>
+        <Incident id="R2-D009-I02" Severity="Medium"/>
+        <Incident id="R2-D009-I03" Severity="High"/>
+        <Incident id="R2-D009-I04" Severity="Low"/>
+        <Incident id="R2-D009-I05" Severity="Medium"/>
+        <Incident id="R2-D009-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D010">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D010-I01" Severity="Medium"/>
+        <Incident id="R2-D010-I02" Severity="High"/>
+        <Incident id="R2-D010-I03" Severity="Low"/>
+        <Incident id="R2-D010-I04" Severity="Medium"/>
+        <Incident id="R2-D010-I05" Severity="High"/>
+        <Incident id="R2-D010-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D011">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D011-I01" Severity="High"/>
+        <Incident id="R2-D011-I02" Severity="Low"/>
+        <Incident id="R2-D011-I03" Severity="Medium"/>
+        <Incident id="R2-D011-I04" Severity="High"/>
+        <Incident id="R2-D011-I05" Severity="Low"/>
+        <Incident id="R2-D011-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D012">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D012-I01" Severity="Low"/>
+        <Incident id="R2-D012-I02" Severity="Medium"/>
+        <Incident id="R2-D012-I03" Severity="High"/>
+        <Incident id="R2-D012-I04" Severity="Low"/>
+        <Incident id="R2-D012-I05" Severity="Medium"/>
+        <Incident id="R2-D012-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D013">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D013-I01" Severity="Medium"/>
+        <Incident id="R2-D013-I02" Severity="High"/>
+        <Incident id="R2-D013-I03" Severity="Low"/>
+        <Incident id="R2-D013-I04" Severity="Medium"/>
+        <Incident id="R2-D013-I05" Severity="High"/>
+        <Incident id="R2-D013-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D014">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D014-I01" Severity="High"/>
+        <Incident id="R2-D014-I02" Severity="Low"/>
+        <Incident id="R2-D014-I03" Severity="Medium"/>
+        <Incident id="R2-D014-I04" Severity="High"/>
+        <Incident id="R2-D014-I05" Severity="Low"/>
+        <Incident id="R2-D014-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D015">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D015-I01" Severity="Low"/>
+        <Incident id="R2-D015-I02" Severity="Medium"/>
+        <Incident id="R2-D015-I03" Severity="High"/>
+        <Incident id="R2-D015-I04" Severity="Low"/>
+        <Incident id="R2-D015-I05" Severity="Medium"/>
+        <Incident id="R2-D015-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D016">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D016-I01" Severity="Medium"/>
+        <Incident id="R2-D016-I02" Severity="High"/>
+        <Incident id="R2-D016-I03" Severity="Low"/>
+        <Incident id="R2-D016-I04" Severity="Medium"/>
+        <Incident id="R2-D016-I05" Severity="High"/>
+        <Incident id="R2-D016-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D017">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D017-I01" Severity="High"/>
+        <Incident id="R2-D017-I02" Severity="Low"/>
+        <Incident id="R2-D017-I03" Severity="Medium"/>
+        <Incident id="R2-D017-I04" Severity="High"/>
+        <Incident id="R2-D017-I05" Severity="Low"/>
+        <Incident id="R2-D017-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D018">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D018-I01" Severity="Low"/>
+        <Incident id="R2-D018-I02" Severity="Medium"/>
+        <Incident id="R2-D018-I03" Severity="High"/>
+        <Incident id="R2-D018-I04" Severity="Low"/>
+        <Incident id="R2-D018-I05" Severity="Medium"/>
+        <Incident id="R2-D018-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D019">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D019-I01" Severity="Medium"/>
+        <Incident id="R2-D019-I02" Severity="High"/>
+        <Incident id="R2-D019-I03" Severity="Low"/>
+        <Incident id="R2-D019-I04" Severity="Medium"/>
+        <Incident id="R2-D019-I05" Severity="High"/>
+        <Incident id="R2-D019-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D020">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D020-I01" Severity="High"/>
+        <Incident id="R2-D020-I02" Severity="Low"/>
+        <Incident id="R2-D020-I03" Severity="Medium"/>
+        <Incident id="R2-D020-I04" Severity="High"/>
+        <Incident id="R2-D020-I05" Severity="Low"/>
+        <Incident id="R2-D020-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D021">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D021-I01" Severity="Low"/>
+        <Incident id="R2-D021-I02" Severity="Medium"/>
+        <Incident id="R2-D021-I03" Severity="High"/>
+        <Incident id="R2-D021-I04" Severity="Low"/>
+        <Incident id="R2-D021-I05" Severity="Medium"/>
+        <Incident id="R2-D021-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D022">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D022-I01" Severity="Medium"/>
+        <Incident id="R2-D022-I02" Severity="High"/>
+        <Incident id="R2-D022-I03" Severity="Low"/>
+        <Incident id="R2-D022-I04" Severity="Medium"/>
+        <Incident id="R2-D022-I05" Severity="High"/>
+        <Incident id="R2-D022-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D023">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D023-I01" Severity="High"/>
+        <Incident id="R2-D023-I02" Severity="Low"/>
+        <Incident id="R2-D023-I03" Severity="Medium"/>
+        <Incident id="R2-D023-I04" Severity="High"/>
+        <Incident id="R2-D023-I05" Severity="Low"/>
+        <Incident id="R2-D023-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D024">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D024-I01" Severity="Low"/>
+        <Incident id="R2-D024-I02" Severity="Medium"/>
+        <Incident id="R2-D024-I03" Severity="High"/>
+        <Incident id="R2-D024-I04" Severity="Low"/>
+        <Incident id="R2-D024-I05" Severity="Medium"/>
+        <Incident id="R2-D024-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D025">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D025-I01" Severity="Medium"/>
+        <Incident id="R2-D025-I02" Severity="High"/>
+        <Incident id="R2-D025-I03" Severity="Low"/>
+        <Incident id="R2-D025-I04" Severity="Medium"/>
+        <Incident id="R2-D025-I05" Severity="High"/>
+        <Incident id="R2-D025-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D026">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D026-I01" Severity="High"/>
+        <Incident id="R2-D026-I02" Severity="Low"/>
+        <Incident id="R2-D026-I03" Severity="Medium"/>
+        <Incident id="R2-D026-I04" Severity="High"/>
+        <Incident id="R2-D026-I05" Severity="Low"/>
+        <Incident id="R2-D026-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D027">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D027-I01" Severity="Low"/>
+        <Incident id="R2-D027-I02" Severity="Medium"/>
+        <Incident id="R2-D027-I03" Severity="High"/>
+        <Incident id="R2-D027-I04" Severity="Low"/>
+        <Incident id="R2-D027-I05" Severity="Medium"/>
+        <Incident id="R2-D027-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D028">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D028-I01" Severity="Medium"/>
+        <Incident id="R2-D028-I02" Severity="High"/>
+        <Incident id="R2-D028-I03" Severity="Low"/>
+        <Incident id="R2-D028-I04" Severity="Medium"/>
+        <Incident id="R2-D028-I05" Severity="High"/>
+        <Incident id="R2-D028-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D029">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D029-I01" Severity="High"/>
+        <Incident id="R2-D029-I02" Severity="Low"/>
+        <Incident id="R2-D029-I03" Severity="Medium"/>
+        <Incident id="R2-D029-I04" Severity="High"/>
+        <Incident id="R2-D029-I05" Severity="Low"/>
+        <Incident id="R2-D029-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D030">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D030-I01" Severity="Low"/>
+        <Incident id="R2-D030-I02" Severity="Medium"/>
+        <Incident id="R2-D030-I03" Severity="High"/>
+        <Incident id="R2-D030-I04" Severity="Low"/>
+        <Incident id="R2-D030-I05" Severity="Medium"/>
+        <Incident id="R2-D030-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D031">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D031-I01" Severity="Medium"/>
+        <Incident id="R2-D031-I02" Severity="High"/>
+        <Incident id="R2-D031-I03" Severity="Low"/>
+        <Incident id="R2-D031-I04" Severity="Medium"/>
+        <Incident id="R2-D031-I05" Severity="High"/>
+        <Incident id="R2-D031-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D032">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D032-I01" Severity="High"/>
+        <Incident id="R2-D032-I02" Severity="Low"/>
+        <Incident id="R2-D032-I03" Severity="Medium"/>
+        <Incident id="R2-D032-I04" Severity="High"/>
+        <Incident id="R2-D032-I05" Severity="Low"/>
+        <Incident id="R2-D032-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D033">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D033-I01" Severity="Low"/>
+        <Incident id="R2-D033-I02" Severity="Medium"/>
+        <Incident id="R2-D033-I03" Severity="High"/>
+        <Incident id="R2-D033-I04" Severity="Low"/>
+        <Incident id="R2-D033-I05" Severity="Medium"/>
+        <Incident id="R2-D033-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D034">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D034-I01" Severity="Medium"/>
+        <Incident id="R2-D034-I02" Severity="High"/>
+        <Incident id="R2-D034-I03" Severity="Low"/>
+        <Incident id="R2-D034-I04" Severity="Medium"/>
+        <Incident id="R2-D034-I05" Severity="High"/>
+        <Incident id="R2-D034-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D035">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D035-I01" Severity="High"/>
+        <Incident id="R2-D035-I02" Severity="Low"/>
+        <Incident id="R2-D035-I03" Severity="Medium"/>
+        <Incident id="R2-D035-I04" Severity="High"/>
+        <Incident id="R2-D035-I05" Severity="Low"/>
+        <Incident id="R2-D035-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D036">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D036-I01" Severity="Low"/>
+        <Incident id="R2-D036-I02" Severity="Medium"/>
+        <Incident id="R2-D036-I03" Severity="High"/>
+        <Incident id="R2-D036-I04" Severity="Low"/>
+        <Incident id="R2-D036-I05" Severity="Medium"/>
+        <Incident id="R2-D036-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D037">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R2-D037-I01" Severity="Medium"/>
+        <Incident id="R2-D037-I02" Severity="High"/>
+        <Incident id="R2-D037-I03" Severity="Low"/>
+        <Incident id="R2-D037-I04" Severity="Medium"/>
+        <Incident id="R2-D037-I05" Severity="High"/>
+        <Incident id="R2-D037-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D038">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R2-D038-I01" Severity="High"/>
+        <Incident id="R2-D038-I02" Severity="Low"/>
+        <Incident id="R2-D038-I03" Severity="Medium"/>
+        <Incident id="R2-D038-I04" Severity="High"/>
+        <Incident id="R2-D038-I05" Severity="Low"/>
+        <Incident id="R2-D038-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D039">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R2-D039-I01" Severity="Low"/>
+        <Incident id="R2-D039-I02" Severity="Medium"/>
+        <Incident id="R2-D039-I03" Severity="High"/>
+        <Incident id="R2-D039-I04" Severity="Low"/>
+        <Incident id="R2-D039-I05" Severity="Medium"/>
+        <Incident id="R2-D039-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R2-D040">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R2-D040-I01" Severity="Medium"/>
+        <Incident id="R2-D040-I02" Severity="High"/>
+        <Incident id="R2-D040-I03" Severity="Low"/>
+        <Incident id="R2-D040-I04" Severity="Medium"/>
+        <Incident id="R2-D040-I05" Severity="High"/>
+        <Incident id="R2-D040-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+  </Region>
+  <Region id="3" name="Region 3">
+    <Device id="R3-D001">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D001-I01" Severity="High"/>
+        <Incident id="R3-D001-I02" Severity="Low"/>
+        <Incident id="R3-D001-I03" Severity="Medium"/>
+        <Incident id="R3-D001-I04" Severity="High"/>
+        <Incident id="R3-D001-I05" Severity="Low"/>
+        <Incident id="R3-D001-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D002">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D002-I01" Severity="Low"/>
+        <Incident id="R3-D002-I02" Severity="Medium"/>
+        <Incident id="R3-D002-I03" Severity="High"/>
+        <Incident id="R3-D002-I04" Severity="Low"/>
+        <Incident id="R3-D002-I05" Severity="Medium"/>
+        <Incident id="R3-D002-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D003">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D003-I01" Severity="Medium"/>
+        <Incident id="R3-D003-I02" Severity="High"/>
+        <Incident id="R3-D003-I03" Severity="Low"/>
+        <Incident id="R3-D003-I04" Severity="Medium"/>
+        <Incident id="R3-D003-I05" Severity="High"/>
+        <Incident id="R3-D003-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D004">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D004-I01" Severity="High"/>
+        <Incident id="R3-D004-I02" Severity="Low"/>
+        <Incident id="R3-D004-I03" Severity="Medium"/>
+        <Incident id="R3-D004-I04" Severity="High"/>
+        <Incident id="R3-D004-I05" Severity="Low"/>
+        <Incident id="R3-D004-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D005">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D005-I01" Severity="Low"/>
+        <Incident id="R3-D005-I02" Severity="Medium"/>
+        <Incident id="R3-D005-I03" Severity="High"/>
+        <Incident id="R3-D005-I04" Severity="Low"/>
+        <Incident id="R3-D005-I05" Severity="Medium"/>
+        <Incident id="R3-D005-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D006">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D006-I01" Severity="Medium"/>
+        <Incident id="R3-D006-I02" Severity="High"/>
+        <Incident id="R3-D006-I03" Severity="Low"/>
+        <Incident id="R3-D006-I04" Severity="Medium"/>
+        <Incident id="R3-D006-I05" Severity="High"/>
+        <Incident id="R3-D006-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D007">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D007-I01" Severity="High"/>
+        <Incident id="R3-D007-I02" Severity="Low"/>
+        <Incident id="R3-D007-I03" Severity="Medium"/>
+        <Incident id="R3-D007-I04" Severity="High"/>
+        <Incident id="R3-D007-I05" Severity="Low"/>
+        <Incident id="R3-D007-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D008">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D008-I01" Severity="Low"/>
+        <Incident id="R3-D008-I02" Severity="Medium"/>
+        <Incident id="R3-D008-I03" Severity="High"/>
+        <Incident id="R3-D008-I04" Severity="Low"/>
+        <Incident id="R3-D008-I05" Severity="Medium"/>
+        <Incident id="R3-D008-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D009">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D009-I01" Severity="Medium"/>
+        <Incident id="R3-D009-I02" Severity="High"/>
+        <Incident id="R3-D009-I03" Severity="Low"/>
+        <Incident id="R3-D009-I04" Severity="Medium"/>
+        <Incident id="R3-D009-I05" Severity="High"/>
+        <Incident id="R3-D009-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D010">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D010-I01" Severity="High"/>
+        <Incident id="R3-D010-I02" Severity="Low"/>
+        <Incident id="R3-D010-I03" Severity="Medium"/>
+        <Incident id="R3-D010-I04" Severity="High"/>
+        <Incident id="R3-D010-I05" Severity="Low"/>
+        <Incident id="R3-D010-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D011">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D011-I01" Severity="Low"/>
+        <Incident id="R3-D011-I02" Severity="Medium"/>
+        <Incident id="R3-D011-I03" Severity="High"/>
+        <Incident id="R3-D011-I04" Severity="Low"/>
+        <Incident id="R3-D011-I05" Severity="Medium"/>
+        <Incident id="R3-D011-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D012">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D012-I01" Severity="Medium"/>
+        <Incident id="R3-D012-I02" Severity="High"/>
+        <Incident id="R3-D012-I03" Severity="Low"/>
+        <Incident id="R3-D012-I04" Severity="Medium"/>
+        <Incident id="R3-D012-I05" Severity="High"/>
+        <Incident id="R3-D012-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D013">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D013-I01" Severity="High"/>
+        <Incident id="R3-D013-I02" Severity="Low"/>
+        <Incident id="R3-D013-I03" Severity="Medium"/>
+        <Incident id="R3-D013-I04" Severity="High"/>
+        <Incident id="R3-D013-I05" Severity="Low"/>
+        <Incident id="R3-D013-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D014">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D014-I01" Severity="Low"/>
+        <Incident id="R3-D014-I02" Severity="Medium"/>
+        <Incident id="R3-D014-I03" Severity="High"/>
+        <Incident id="R3-D014-I04" Severity="Low"/>
+        <Incident id="R3-D014-I05" Severity="Medium"/>
+        <Incident id="R3-D014-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D015">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D015-I01" Severity="Medium"/>
+        <Incident id="R3-D015-I02" Severity="High"/>
+        <Incident id="R3-D015-I03" Severity="Low"/>
+        <Incident id="R3-D015-I04" Severity="Medium"/>
+        <Incident id="R3-D015-I05" Severity="High"/>
+        <Incident id="R3-D015-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D016">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D016-I01" Severity="High"/>
+        <Incident id="R3-D016-I02" Severity="Low"/>
+        <Incident id="R3-D016-I03" Severity="Medium"/>
+        <Incident id="R3-D016-I04" Severity="High"/>
+        <Incident id="R3-D016-I05" Severity="Low"/>
+        <Incident id="R3-D016-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D017">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D017-I01" Severity="Low"/>
+        <Incident id="R3-D017-I02" Severity="Medium"/>
+        <Incident id="R3-D017-I03" Severity="High"/>
+        <Incident id="R3-D017-I04" Severity="Low"/>
+        <Incident id="R3-D017-I05" Severity="Medium"/>
+        <Incident id="R3-D017-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D018">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D018-I01" Severity="Medium"/>
+        <Incident id="R3-D018-I02" Severity="High"/>
+        <Incident id="R3-D018-I03" Severity="Low"/>
+        <Incident id="R3-D018-I04" Severity="Medium"/>
+        <Incident id="R3-D018-I05" Severity="High"/>
+        <Incident id="R3-D018-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D019">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D019-I01" Severity="High"/>
+        <Incident id="R3-D019-I02" Severity="Low"/>
+        <Incident id="R3-D019-I03" Severity="Medium"/>
+        <Incident id="R3-D019-I04" Severity="High"/>
+        <Incident id="R3-D019-I05" Severity="Low"/>
+        <Incident id="R3-D019-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D020">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D020-I01" Severity="Low"/>
+        <Incident id="R3-D020-I02" Severity="Medium"/>
+        <Incident id="R3-D020-I03" Severity="High"/>
+        <Incident id="R3-D020-I04" Severity="Low"/>
+        <Incident id="R3-D020-I05" Severity="Medium"/>
+        <Incident id="R3-D020-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D021">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D021-I01" Severity="Medium"/>
+        <Incident id="R3-D021-I02" Severity="High"/>
+        <Incident id="R3-D021-I03" Severity="Low"/>
+        <Incident id="R3-D021-I04" Severity="Medium"/>
+        <Incident id="R3-D021-I05" Severity="High"/>
+        <Incident id="R3-D021-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D022">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D022-I01" Severity="High"/>
+        <Incident id="R3-D022-I02" Severity="Low"/>
+        <Incident id="R3-D022-I03" Severity="Medium"/>
+        <Incident id="R3-D022-I04" Severity="High"/>
+        <Incident id="R3-D022-I05" Severity="Low"/>
+        <Incident id="R3-D022-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D023">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D023-I01" Severity="Low"/>
+        <Incident id="R3-D023-I02" Severity="Medium"/>
+        <Incident id="R3-D023-I03" Severity="High"/>
+        <Incident id="R3-D023-I04" Severity="Low"/>
+        <Incident id="R3-D023-I05" Severity="Medium"/>
+        <Incident id="R3-D023-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D024">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D024-I01" Severity="Medium"/>
+        <Incident id="R3-D024-I02" Severity="High"/>
+        <Incident id="R3-D024-I03" Severity="Low"/>
+        <Incident id="R3-D024-I04" Severity="Medium"/>
+        <Incident id="R3-D024-I05" Severity="High"/>
+        <Incident id="R3-D024-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D025">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D025-I01" Severity="High"/>
+        <Incident id="R3-D025-I02" Severity="Low"/>
+        <Incident id="R3-D025-I03" Severity="Medium"/>
+        <Incident id="R3-D025-I04" Severity="High"/>
+        <Incident id="R3-D025-I05" Severity="Low"/>
+        <Incident id="R3-D025-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D026">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D026-I01" Severity="Low"/>
+        <Incident id="R3-D026-I02" Severity="Medium"/>
+        <Incident id="R3-D026-I03" Severity="High"/>
+        <Incident id="R3-D026-I04" Severity="Low"/>
+        <Incident id="R3-D026-I05" Severity="Medium"/>
+        <Incident id="R3-D026-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D027">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D027-I01" Severity="Medium"/>
+        <Incident id="R3-D027-I02" Severity="High"/>
+        <Incident id="R3-D027-I03" Severity="Low"/>
+        <Incident id="R3-D027-I04" Severity="Medium"/>
+        <Incident id="R3-D027-I05" Severity="High"/>
+        <Incident id="R3-D027-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D028">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D028-I01" Severity="High"/>
+        <Incident id="R3-D028-I02" Severity="Low"/>
+        <Incident id="R3-D028-I03" Severity="Medium"/>
+        <Incident id="R3-D028-I04" Severity="High"/>
+        <Incident id="R3-D028-I05" Severity="Low"/>
+        <Incident id="R3-D028-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D029">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D029-I01" Severity="Low"/>
+        <Incident id="R3-D029-I02" Severity="Medium"/>
+        <Incident id="R3-D029-I03" Severity="High"/>
+        <Incident id="R3-D029-I04" Severity="Low"/>
+        <Incident id="R3-D029-I05" Severity="Medium"/>
+        <Incident id="R3-D029-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D030">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D030-I01" Severity="Medium"/>
+        <Incident id="R3-D030-I02" Severity="High"/>
+        <Incident id="R3-D030-I03" Severity="Low"/>
+        <Incident id="R3-D030-I04" Severity="Medium"/>
+        <Incident id="R3-D030-I05" Severity="High"/>
+        <Incident id="R3-D030-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D031">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D031-I01" Severity="High"/>
+        <Incident id="R3-D031-I02" Severity="Low"/>
+        <Incident id="R3-D031-I03" Severity="Medium"/>
+        <Incident id="R3-D031-I04" Severity="High"/>
+        <Incident id="R3-D031-I05" Severity="Low"/>
+        <Incident id="R3-D031-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D032">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D032-I01" Severity="Low"/>
+        <Incident id="R3-D032-I02" Severity="Medium"/>
+        <Incident id="R3-D032-I03" Severity="High"/>
+        <Incident id="R3-D032-I04" Severity="Low"/>
+        <Incident id="R3-D032-I05" Severity="Medium"/>
+        <Incident id="R3-D032-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D033">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D033-I01" Severity="Medium"/>
+        <Incident id="R3-D033-I02" Severity="High"/>
+        <Incident id="R3-D033-I03" Severity="Low"/>
+        <Incident id="R3-D033-I04" Severity="Medium"/>
+        <Incident id="R3-D033-I05" Severity="High"/>
+        <Incident id="R3-D033-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D034">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D034-I01" Severity="High"/>
+        <Incident id="R3-D034-I02" Severity="Low"/>
+        <Incident id="R3-D034-I03" Severity="Medium"/>
+        <Incident id="R3-D034-I04" Severity="High"/>
+        <Incident id="R3-D034-I05" Severity="Low"/>
+        <Incident id="R3-D034-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D035">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D035-I01" Severity="Low"/>
+        <Incident id="R3-D035-I02" Severity="Medium"/>
+        <Incident id="R3-D035-I03" Severity="High"/>
+        <Incident id="R3-D035-I04" Severity="Low"/>
+        <Incident id="R3-D035-I05" Severity="Medium"/>
+        <Incident id="R3-D035-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D036">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D036-I01" Severity="Medium"/>
+        <Incident id="R3-D036-I02" Severity="High"/>
+        <Incident id="R3-D036-I03" Severity="Low"/>
+        <Incident id="R3-D036-I04" Severity="Medium"/>
+        <Incident id="R3-D036-I05" Severity="High"/>
+        <Incident id="R3-D036-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D037">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R3-D037-I01" Severity="High"/>
+        <Incident id="R3-D037-I02" Severity="Low"/>
+        <Incident id="R3-D037-I03" Severity="Medium"/>
+        <Incident id="R3-D037-I04" Severity="High"/>
+        <Incident id="R3-D037-I05" Severity="Low"/>
+        <Incident id="R3-D037-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D038">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R3-D038-I01" Severity="Low"/>
+        <Incident id="R3-D038-I02" Severity="Medium"/>
+        <Incident id="R3-D038-I03" Severity="High"/>
+        <Incident id="R3-D038-I04" Severity="Low"/>
+        <Incident id="R3-D038-I05" Severity="Medium"/>
+        <Incident id="R3-D038-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D039">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R3-D039-I01" Severity="Medium"/>
+        <Incident id="R3-D039-I02" Severity="High"/>
+        <Incident id="R3-D039-I03" Severity="Low"/>
+        <Incident id="R3-D039-I04" Severity="Medium"/>
+        <Incident id="R3-D039-I05" Severity="High"/>
+        <Incident id="R3-D039-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R3-D040">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R3-D040-I01" Severity="High"/>
+        <Incident id="R3-D040-I02" Severity="Low"/>
+        <Incident id="R3-D040-I03" Severity="Medium"/>
+        <Incident id="R3-D040-I04" Severity="High"/>
+        <Incident id="R3-D040-I05" Severity="Low"/>
+        <Incident id="R3-D040-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+  </Region>
+  <Region id="4" name="Region 4">
+    <Device id="R4-D001">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D001-I01" Severity="Low"/>
+        <Incident id="R4-D001-I02" Severity="Medium"/>
+        <Incident id="R4-D001-I03" Severity="High"/>
+        <Incident id="R4-D001-I04" Severity="Low"/>
+        <Incident id="R4-D001-I05" Severity="Medium"/>
+        <Incident id="R4-D001-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D002">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D002-I01" Severity="Medium"/>
+        <Incident id="R4-D002-I02" Severity="High"/>
+        <Incident id="R4-D002-I03" Severity="Low"/>
+        <Incident id="R4-D002-I04" Severity="Medium"/>
+        <Incident id="R4-D002-I05" Severity="High"/>
+        <Incident id="R4-D002-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D003">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D003-I01" Severity="High"/>
+        <Incident id="R4-D003-I02" Severity="Low"/>
+        <Incident id="R4-D003-I03" Severity="Medium"/>
+        <Incident id="R4-D003-I04" Severity="High"/>
+        <Incident id="R4-D003-I05" Severity="Low"/>
+        <Incident id="R4-D003-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D004">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D004-I01" Severity="Low"/>
+        <Incident id="R4-D004-I02" Severity="Medium"/>
+        <Incident id="R4-D004-I03" Severity="High"/>
+        <Incident id="R4-D004-I04" Severity="Low"/>
+        <Incident id="R4-D004-I05" Severity="Medium"/>
+        <Incident id="R4-D004-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D005">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D005-I01" Severity="Medium"/>
+        <Incident id="R4-D005-I02" Severity="High"/>
+        <Incident id="R4-D005-I03" Severity="Low"/>
+        <Incident id="R4-D005-I04" Severity="Medium"/>
+        <Incident id="R4-D005-I05" Severity="High"/>
+        <Incident id="R4-D005-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D006">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D006-I01" Severity="High"/>
+        <Incident id="R4-D006-I02" Severity="Low"/>
+        <Incident id="R4-D006-I03" Severity="Medium"/>
+        <Incident id="R4-D006-I04" Severity="High"/>
+        <Incident id="R4-D006-I05" Severity="Low"/>
+        <Incident id="R4-D006-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D007">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D007-I01" Severity="Low"/>
+        <Incident id="R4-D007-I02" Severity="Medium"/>
+        <Incident id="R4-D007-I03" Severity="High"/>
+        <Incident id="R4-D007-I04" Severity="Low"/>
+        <Incident id="R4-D007-I05" Severity="Medium"/>
+        <Incident id="R4-D007-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D008">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D008-I01" Severity="Medium"/>
+        <Incident id="R4-D008-I02" Severity="High"/>
+        <Incident id="R4-D008-I03" Severity="Low"/>
+        <Incident id="R4-D008-I04" Severity="Medium"/>
+        <Incident id="R4-D008-I05" Severity="High"/>
+        <Incident id="R4-D008-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D009">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D009-I01" Severity="High"/>
+        <Incident id="R4-D009-I02" Severity="Low"/>
+        <Incident id="R4-D009-I03" Severity="Medium"/>
+        <Incident id="R4-D009-I04" Severity="High"/>
+        <Incident id="R4-D009-I05" Severity="Low"/>
+        <Incident id="R4-D009-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D010">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D010-I01" Severity="Low"/>
+        <Incident id="R4-D010-I02" Severity="Medium"/>
+        <Incident id="R4-D010-I03" Severity="High"/>
+        <Incident id="R4-D010-I04" Severity="Low"/>
+        <Incident id="R4-D010-I05" Severity="Medium"/>
+        <Incident id="R4-D010-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D011">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D011-I01" Severity="Medium"/>
+        <Incident id="R4-D011-I02" Severity="High"/>
+        <Incident id="R4-D011-I03" Severity="Low"/>
+        <Incident id="R4-D011-I04" Severity="Medium"/>
+        <Incident id="R4-D011-I05" Severity="High"/>
+        <Incident id="R4-D011-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D012">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D012-I01" Severity="High"/>
+        <Incident id="R4-D012-I02" Severity="Low"/>
+        <Incident id="R4-D012-I03" Severity="Medium"/>
+        <Incident id="R4-D012-I04" Severity="High"/>
+        <Incident id="R4-D012-I05" Severity="Low"/>
+        <Incident id="R4-D012-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D013">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D013-I01" Severity="Low"/>
+        <Incident id="R4-D013-I02" Severity="Medium"/>
+        <Incident id="R4-D013-I03" Severity="High"/>
+        <Incident id="R4-D013-I04" Severity="Low"/>
+        <Incident id="R4-D013-I05" Severity="Medium"/>
+        <Incident id="R4-D013-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D014">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D014-I01" Severity="Medium"/>
+        <Incident id="R4-D014-I02" Severity="High"/>
+        <Incident id="R4-D014-I03" Severity="Low"/>
+        <Incident id="R4-D014-I04" Severity="Medium"/>
+        <Incident id="R4-D014-I05" Severity="High"/>
+        <Incident id="R4-D014-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D015">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D015-I01" Severity="High"/>
+        <Incident id="R4-D015-I02" Severity="Low"/>
+        <Incident id="R4-D015-I03" Severity="Medium"/>
+        <Incident id="R4-D015-I04" Severity="High"/>
+        <Incident id="R4-D015-I05" Severity="Low"/>
+        <Incident id="R4-D015-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D016">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D016-I01" Severity="Low"/>
+        <Incident id="R4-D016-I02" Severity="Medium"/>
+        <Incident id="R4-D016-I03" Severity="High"/>
+        <Incident id="R4-D016-I04" Severity="Low"/>
+        <Incident id="R4-D016-I05" Severity="Medium"/>
+        <Incident id="R4-D016-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D017">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D017-I01" Severity="Medium"/>
+        <Incident id="R4-D017-I02" Severity="High"/>
+        <Incident id="R4-D017-I03" Severity="Low"/>
+        <Incident id="R4-D017-I04" Severity="Medium"/>
+        <Incident id="R4-D017-I05" Severity="High"/>
+        <Incident id="R4-D017-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D018">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D018-I01" Severity="High"/>
+        <Incident id="R4-D018-I02" Severity="Low"/>
+        <Incident id="R4-D018-I03" Severity="Medium"/>
+        <Incident id="R4-D018-I04" Severity="High"/>
+        <Incident id="R4-D018-I05" Severity="Low"/>
+        <Incident id="R4-D018-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D019">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D019-I01" Severity="Low"/>
+        <Incident id="R4-D019-I02" Severity="Medium"/>
+        <Incident id="R4-D019-I03" Severity="High"/>
+        <Incident id="R4-D019-I04" Severity="Low"/>
+        <Incident id="R4-D019-I05" Severity="Medium"/>
+        <Incident id="R4-D019-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D020">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D020-I01" Severity="Medium"/>
+        <Incident id="R4-D020-I02" Severity="High"/>
+        <Incident id="R4-D020-I03" Severity="Low"/>
+        <Incident id="R4-D020-I04" Severity="Medium"/>
+        <Incident id="R4-D020-I05" Severity="High"/>
+        <Incident id="R4-D020-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D021">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D021-I01" Severity="High"/>
+        <Incident id="R4-D021-I02" Severity="Low"/>
+        <Incident id="R4-D021-I03" Severity="Medium"/>
+        <Incident id="R4-D021-I04" Severity="High"/>
+        <Incident id="R4-D021-I05" Severity="Low"/>
+        <Incident id="R4-D021-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D022">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D022-I01" Severity="Low"/>
+        <Incident id="R4-D022-I02" Severity="Medium"/>
+        <Incident id="R4-D022-I03" Severity="High"/>
+        <Incident id="R4-D022-I04" Severity="Low"/>
+        <Incident id="R4-D022-I05" Severity="Medium"/>
+        <Incident id="R4-D022-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D023">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D023-I01" Severity="Medium"/>
+        <Incident id="R4-D023-I02" Severity="High"/>
+        <Incident id="R4-D023-I03" Severity="Low"/>
+        <Incident id="R4-D023-I04" Severity="Medium"/>
+        <Incident id="R4-D023-I05" Severity="High"/>
+        <Incident id="R4-D023-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D024">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D024-I01" Severity="High"/>
+        <Incident id="R4-D024-I02" Severity="Low"/>
+        <Incident id="R4-D024-I03" Severity="Medium"/>
+        <Incident id="R4-D024-I04" Severity="High"/>
+        <Incident id="R4-D024-I05" Severity="Low"/>
+        <Incident id="R4-D024-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D025">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D025-I01" Severity="Low"/>
+        <Incident id="R4-D025-I02" Severity="Medium"/>
+        <Incident id="R4-D025-I03" Severity="High"/>
+        <Incident id="R4-D025-I04" Severity="Low"/>
+        <Incident id="R4-D025-I05" Severity="Medium"/>
+        <Incident id="R4-D025-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D026">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D026-I01" Severity="Medium"/>
+        <Incident id="R4-D026-I02" Severity="High"/>
+        <Incident id="R4-D026-I03" Severity="Low"/>
+        <Incident id="R4-D026-I04" Severity="Medium"/>
+        <Incident id="R4-D026-I05" Severity="High"/>
+        <Incident id="R4-D026-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D027">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D027-I01" Severity="High"/>
+        <Incident id="R4-D027-I02" Severity="Low"/>
+        <Incident id="R4-D027-I03" Severity="Medium"/>
+        <Incident id="R4-D027-I04" Severity="High"/>
+        <Incident id="R4-D027-I05" Severity="Low"/>
+        <Incident id="R4-D027-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D028">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D028-I01" Severity="Low"/>
+        <Incident id="R4-D028-I02" Severity="Medium"/>
+        <Incident id="R4-D028-I03" Severity="High"/>
+        <Incident id="R4-D028-I04" Severity="Low"/>
+        <Incident id="R4-D028-I05" Severity="Medium"/>
+        <Incident id="R4-D028-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D029">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D029-I01" Severity="Medium"/>
+        <Incident id="R4-D029-I02" Severity="High"/>
+        <Incident id="R4-D029-I03" Severity="Low"/>
+        <Incident id="R4-D029-I04" Severity="Medium"/>
+        <Incident id="R4-D029-I05" Severity="High"/>
+        <Incident id="R4-D029-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D030">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D030-I01" Severity="High"/>
+        <Incident id="R4-D030-I02" Severity="Low"/>
+        <Incident id="R4-D030-I03" Severity="Medium"/>
+        <Incident id="R4-D030-I04" Severity="High"/>
+        <Incident id="R4-D030-I05" Severity="Low"/>
+        <Incident id="R4-D030-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D031">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D031-I01" Severity="Low"/>
+        <Incident id="R4-D031-I02" Severity="Medium"/>
+        <Incident id="R4-D031-I03" Severity="High"/>
+        <Incident id="R4-D031-I04" Severity="Low"/>
+        <Incident id="R4-D031-I05" Severity="Medium"/>
+        <Incident id="R4-D031-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D032">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D032-I01" Severity="Medium"/>
+        <Incident id="R4-D032-I02" Severity="High"/>
+        <Incident id="R4-D032-I03" Severity="Low"/>
+        <Incident id="R4-D032-I04" Severity="Medium"/>
+        <Incident id="R4-D032-I05" Severity="High"/>
+        <Incident id="R4-D032-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D033">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D033-I01" Severity="High"/>
+        <Incident id="R4-D033-I02" Severity="Low"/>
+        <Incident id="R4-D033-I03" Severity="Medium"/>
+        <Incident id="R4-D033-I04" Severity="High"/>
+        <Incident id="R4-D033-I05" Severity="Low"/>
+        <Incident id="R4-D033-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D034">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D034-I01" Severity="Low"/>
+        <Incident id="R4-D034-I02" Severity="Medium"/>
+        <Incident id="R4-D034-I03" Severity="High"/>
+        <Incident id="R4-D034-I04" Severity="Low"/>
+        <Incident id="R4-D034-I05" Severity="Medium"/>
+        <Incident id="R4-D034-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D035">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D035-I01" Severity="Medium"/>
+        <Incident id="R4-D035-I02" Severity="High"/>
+        <Incident id="R4-D035-I03" Severity="Low"/>
+        <Incident id="R4-D035-I04" Severity="Medium"/>
+        <Incident id="R4-D035-I05" Severity="High"/>
+        <Incident id="R4-D035-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D036">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D036-I01" Severity="High"/>
+        <Incident id="R4-D036-I02" Severity="Low"/>
+        <Incident id="R4-D036-I03" Severity="Medium"/>
+        <Incident id="R4-D036-I04" Severity="High"/>
+        <Incident id="R4-D036-I05" Severity="Low"/>
+        <Incident id="R4-D036-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D037">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R4-D037-I01" Severity="Low"/>
+        <Incident id="R4-D037-I02" Severity="Medium"/>
+        <Incident id="R4-D037-I03" Severity="High"/>
+        <Incident id="R4-D037-I04" Severity="Low"/>
+        <Incident id="R4-D037-I05" Severity="Medium"/>
+        <Incident id="R4-D037-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D038">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R4-D038-I01" Severity="Medium"/>
+        <Incident id="R4-D038-I02" Severity="High"/>
+        <Incident id="R4-D038-I03" Severity="Low"/>
+        <Incident id="R4-D038-I04" Severity="Medium"/>
+        <Incident id="R4-D038-I05" Severity="High"/>
+        <Incident id="R4-D038-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D039">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R4-D039-I01" Severity="High"/>
+        <Incident id="R4-D039-I02" Severity="Low"/>
+        <Incident id="R4-D039-I03" Severity="Medium"/>
+        <Incident id="R4-D039-I04" Severity="High"/>
+        <Incident id="R4-D039-I05" Severity="Low"/>
+        <Incident id="R4-D039-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R4-D040">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R4-D040-I01" Severity="Low"/>
+        <Incident id="R4-D040-I02" Severity="Medium"/>
+        <Incident id="R4-D040-I03" Severity="High"/>
+        <Incident id="R4-D040-I04" Severity="Low"/>
+        <Incident id="R4-D040-I05" Severity="Medium"/>
+        <Incident id="R4-D040-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+  </Region>
+  <Region id="5" name="Region 5">
+    <Device id="R5-D001">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D001-I01" Severity="Medium"/>
+        <Incident id="R5-D001-I02" Severity="High"/>
+        <Incident id="R5-D001-I03" Severity="Low"/>
+        <Incident id="R5-D001-I04" Severity="Medium"/>
+        <Incident id="R5-D001-I05" Severity="High"/>
+        <Incident id="R5-D001-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D002">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D002-I01" Severity="High"/>
+        <Incident id="R5-D002-I02" Severity="Low"/>
+        <Incident id="R5-D002-I03" Severity="Medium"/>
+        <Incident id="R5-D002-I04" Severity="High"/>
+        <Incident id="R5-D002-I05" Severity="Low"/>
+        <Incident id="R5-D002-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D003">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D003-I01" Severity="Low"/>
+        <Incident id="R5-D003-I02" Severity="Medium"/>
+        <Incident id="R5-D003-I03" Severity="High"/>
+        <Incident id="R5-D003-I04" Severity="Low"/>
+        <Incident id="R5-D003-I05" Severity="Medium"/>
+        <Incident id="R5-D003-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D004">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D004-I01" Severity="Medium"/>
+        <Incident id="R5-D004-I02" Severity="High"/>
+        <Incident id="R5-D004-I03" Severity="Low"/>
+        <Incident id="R5-D004-I04" Severity="Medium"/>
+        <Incident id="R5-D004-I05" Severity="High"/>
+        <Incident id="R5-D004-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D005">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D005-I01" Severity="High"/>
+        <Incident id="R5-D005-I02" Severity="Low"/>
+        <Incident id="R5-D005-I03" Severity="Medium"/>
+        <Incident id="R5-D005-I04" Severity="High"/>
+        <Incident id="R5-D005-I05" Severity="Low"/>
+        <Incident id="R5-D005-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D006">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D006-I01" Severity="Low"/>
+        <Incident id="R5-D006-I02" Severity="Medium"/>
+        <Incident id="R5-D006-I03" Severity="High"/>
+        <Incident id="R5-D006-I04" Severity="Low"/>
+        <Incident id="R5-D006-I05" Severity="Medium"/>
+        <Incident id="R5-D006-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D007">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D007-I01" Severity="Medium"/>
+        <Incident id="R5-D007-I02" Severity="High"/>
+        <Incident id="R5-D007-I03" Severity="Low"/>
+        <Incident id="R5-D007-I04" Severity="Medium"/>
+        <Incident id="R5-D007-I05" Severity="High"/>
+        <Incident id="R5-D007-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D008">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D008-I01" Severity="High"/>
+        <Incident id="R5-D008-I02" Severity="Low"/>
+        <Incident id="R5-D008-I03" Severity="Medium"/>
+        <Incident id="R5-D008-I04" Severity="High"/>
+        <Incident id="R5-D008-I05" Severity="Low"/>
+        <Incident id="R5-D008-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D009">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D009-I01" Severity="Low"/>
+        <Incident id="R5-D009-I02" Severity="Medium"/>
+        <Incident id="R5-D009-I03" Severity="High"/>
+        <Incident id="R5-D009-I04" Severity="Low"/>
+        <Incident id="R5-D009-I05" Severity="Medium"/>
+        <Incident id="R5-D009-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D010">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D010-I01" Severity="Medium"/>
+        <Incident id="R5-D010-I02" Severity="High"/>
+        <Incident id="R5-D010-I03" Severity="Low"/>
+        <Incident id="R5-D010-I04" Severity="Medium"/>
+        <Incident id="R5-D010-I05" Severity="High"/>
+        <Incident id="R5-D010-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D011">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D011-I01" Severity="High"/>
+        <Incident id="R5-D011-I02" Severity="Low"/>
+        <Incident id="R5-D011-I03" Severity="Medium"/>
+        <Incident id="R5-D011-I04" Severity="High"/>
+        <Incident id="R5-D011-I05" Severity="Low"/>
+        <Incident id="R5-D011-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D012">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D012-I01" Severity="Low"/>
+        <Incident id="R5-D012-I02" Severity="Medium"/>
+        <Incident id="R5-D012-I03" Severity="High"/>
+        <Incident id="R5-D012-I04" Severity="Low"/>
+        <Incident id="R5-D012-I05" Severity="Medium"/>
+        <Incident id="R5-D012-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D013">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D013-I01" Severity="Medium"/>
+        <Incident id="R5-D013-I02" Severity="High"/>
+        <Incident id="R5-D013-I03" Severity="Low"/>
+        <Incident id="R5-D013-I04" Severity="Medium"/>
+        <Incident id="R5-D013-I05" Severity="High"/>
+        <Incident id="R5-D013-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D014">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D014-I01" Severity="High"/>
+        <Incident id="R5-D014-I02" Severity="Low"/>
+        <Incident id="R5-D014-I03" Severity="Medium"/>
+        <Incident id="R5-D014-I04" Severity="High"/>
+        <Incident id="R5-D014-I05" Severity="Low"/>
+        <Incident id="R5-D014-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D015">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D015-I01" Severity="Low"/>
+        <Incident id="R5-D015-I02" Severity="Medium"/>
+        <Incident id="R5-D015-I03" Severity="High"/>
+        <Incident id="R5-D015-I04" Severity="Low"/>
+        <Incident id="R5-D015-I05" Severity="Medium"/>
+        <Incident id="R5-D015-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D016">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D016-I01" Severity="Medium"/>
+        <Incident id="R5-D016-I02" Severity="High"/>
+        <Incident id="R5-D016-I03" Severity="Low"/>
+        <Incident id="R5-D016-I04" Severity="Medium"/>
+        <Incident id="R5-D016-I05" Severity="High"/>
+        <Incident id="R5-D016-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D017">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D017-I01" Severity="High"/>
+        <Incident id="R5-D017-I02" Severity="Low"/>
+        <Incident id="R5-D017-I03" Severity="Medium"/>
+        <Incident id="R5-D017-I04" Severity="High"/>
+        <Incident id="R5-D017-I05" Severity="Low"/>
+        <Incident id="R5-D017-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D018">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D018-I01" Severity="Low"/>
+        <Incident id="R5-D018-I02" Severity="Medium"/>
+        <Incident id="R5-D018-I03" Severity="High"/>
+        <Incident id="R5-D018-I04" Severity="Low"/>
+        <Incident id="R5-D018-I05" Severity="Medium"/>
+        <Incident id="R5-D018-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D019">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D019-I01" Severity="Medium"/>
+        <Incident id="R5-D019-I02" Severity="High"/>
+        <Incident id="R5-D019-I03" Severity="Low"/>
+        <Incident id="R5-D019-I04" Severity="Medium"/>
+        <Incident id="R5-D019-I05" Severity="High"/>
+        <Incident id="R5-D019-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D020">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D020-I01" Severity="High"/>
+        <Incident id="R5-D020-I02" Severity="Low"/>
+        <Incident id="R5-D020-I03" Severity="Medium"/>
+        <Incident id="R5-D020-I04" Severity="High"/>
+        <Incident id="R5-D020-I05" Severity="Low"/>
+        <Incident id="R5-D020-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D021">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D021-I01" Severity="Low"/>
+        <Incident id="R5-D021-I02" Severity="Medium"/>
+        <Incident id="R5-D021-I03" Severity="High"/>
+        <Incident id="R5-D021-I04" Severity="Low"/>
+        <Incident id="R5-D021-I05" Severity="Medium"/>
+        <Incident id="R5-D021-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D022">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D022-I01" Severity="Medium"/>
+        <Incident id="R5-D022-I02" Severity="High"/>
+        <Incident id="R5-D022-I03" Severity="Low"/>
+        <Incident id="R5-D022-I04" Severity="Medium"/>
+        <Incident id="R5-D022-I05" Severity="High"/>
+        <Incident id="R5-D022-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D023">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D023-I01" Severity="High"/>
+        <Incident id="R5-D023-I02" Severity="Low"/>
+        <Incident id="R5-D023-I03" Severity="Medium"/>
+        <Incident id="R5-D023-I04" Severity="High"/>
+        <Incident id="R5-D023-I05" Severity="Low"/>
+        <Incident id="R5-D023-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D024">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D024-I01" Severity="Low"/>
+        <Incident id="R5-D024-I02" Severity="Medium"/>
+        <Incident id="R5-D024-I03" Severity="High"/>
+        <Incident id="R5-D024-I04" Severity="Low"/>
+        <Incident id="R5-D024-I05" Severity="Medium"/>
+        <Incident id="R5-D024-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D025">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D025-I01" Severity="Medium"/>
+        <Incident id="R5-D025-I02" Severity="High"/>
+        <Incident id="R5-D025-I03" Severity="Low"/>
+        <Incident id="R5-D025-I04" Severity="Medium"/>
+        <Incident id="R5-D025-I05" Severity="High"/>
+        <Incident id="R5-D025-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D026">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D026-I01" Severity="High"/>
+        <Incident id="R5-D026-I02" Severity="Low"/>
+        <Incident id="R5-D026-I03" Severity="Medium"/>
+        <Incident id="R5-D026-I04" Severity="High"/>
+        <Incident id="R5-D026-I05" Severity="Low"/>
+        <Incident id="R5-D026-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D027">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D027-I01" Severity="Low"/>
+        <Incident id="R5-D027-I02" Severity="Medium"/>
+        <Incident id="R5-D027-I03" Severity="High"/>
+        <Incident id="R5-D027-I04" Severity="Low"/>
+        <Incident id="R5-D027-I05" Severity="Medium"/>
+        <Incident id="R5-D027-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D028">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D028-I01" Severity="Medium"/>
+        <Incident id="R5-D028-I02" Severity="High"/>
+        <Incident id="R5-D028-I03" Severity="Low"/>
+        <Incident id="R5-D028-I04" Severity="Medium"/>
+        <Incident id="R5-D028-I05" Severity="High"/>
+        <Incident id="R5-D028-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D029">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D029-I01" Severity="High"/>
+        <Incident id="R5-D029-I02" Severity="Low"/>
+        <Incident id="R5-D029-I03" Severity="Medium"/>
+        <Incident id="R5-D029-I04" Severity="High"/>
+        <Incident id="R5-D029-I05" Severity="Low"/>
+        <Incident id="R5-D029-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D030">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D030-I01" Severity="Low"/>
+        <Incident id="R5-D030-I02" Severity="Medium"/>
+        <Incident id="R5-D030-I03" Severity="High"/>
+        <Incident id="R5-D030-I04" Severity="Low"/>
+        <Incident id="R5-D030-I05" Severity="Medium"/>
+        <Incident id="R5-D030-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D031">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D031-I01" Severity="Medium"/>
+        <Incident id="R5-D031-I02" Severity="High"/>
+        <Incident id="R5-D031-I03" Severity="Low"/>
+        <Incident id="R5-D031-I04" Severity="Medium"/>
+        <Incident id="R5-D031-I05" Severity="High"/>
+        <Incident id="R5-D031-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D032">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D032-I01" Severity="High"/>
+        <Incident id="R5-D032-I02" Severity="Low"/>
+        <Incident id="R5-D032-I03" Severity="Medium"/>
+        <Incident id="R5-D032-I04" Severity="High"/>
+        <Incident id="R5-D032-I05" Severity="Low"/>
+        <Incident id="R5-D032-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D033">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D033-I01" Severity="Low"/>
+        <Incident id="R5-D033-I02" Severity="Medium"/>
+        <Incident id="R5-D033-I03" Severity="High"/>
+        <Incident id="R5-D033-I04" Severity="Low"/>
+        <Incident id="R5-D033-I05" Severity="Medium"/>
+        <Incident id="R5-D033-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D034">
+      <Manufacturer>Eaton</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D034-I01" Severity="Medium"/>
+        <Incident id="R5-D034-I02" Severity="High"/>
+        <Incident id="R5-D034-I03" Severity="Low"/>
+        <Incident id="R5-D034-I04" Severity="Medium"/>
+        <Incident id="R5-D034-I05" Severity="High"/>
+        <Incident id="R5-D034-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D035">
+      <Manufacturer>SEL</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D035-I01" Severity="High"/>
+        <Incident id="R5-D035-I02" Severity="Low"/>
+        <Incident id="R5-D035-I03" Severity="Medium"/>
+        <Incident id="R5-D035-I04" Severity="High"/>
+        <Incident id="R5-D035-I05" Severity="Low"/>
+        <Incident id="R5-D035-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D036">
+      <Manufacturer>Mitsubishi Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D036-I01" Severity="Low"/>
+        <Incident id="R5-D036-I02" Severity="Medium"/>
+        <Incident id="R5-D036-I03" Severity="High"/>
+        <Incident id="R5-D036-I04" Severity="Low"/>
+        <Incident id="R5-D036-I05" Severity="Medium"/>
+        <Incident id="R5-D036-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D037">
+      <Manufacturer>GE Vernova</Manufacturer>
+      <Type>Switch</Type>
+      <Incidents>
+        <Incident id="R5-D037-I01" Severity="Medium"/>
+        <Incident id="R5-D037-I02" Severity="High"/>
+        <Incident id="R5-D037-I03" Severity="Low"/>
+        <Incident id="R5-D037-I04" Severity="Medium"/>
+        <Incident id="R5-D037-I05" Severity="High"/>
+        <Incident id="R5-D037-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D038">
+      <Manufacturer>ABB</Manufacturer>
+      <Type>VoltageRegulator</Type>
+      <Incidents>
+        <Incident id="R5-D038-I01" Severity="High"/>
+        <Incident id="R5-D038-I02" Severity="Low"/>
+        <Incident id="R5-D038-I03" Severity="Medium"/>
+        <Incident id="R5-D038-I04" Severity="High"/>
+        <Incident id="R5-D038-I05" Severity="Low"/>
+        <Incident id="R5-D038-I06" Severity="Medium"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D039">
+      <Manufacturer>Siemens</Manufacturer>
+      <Type>Recloser</Type>
+      <Incidents>
+        <Incident id="R5-D039-I01" Severity="Low"/>
+        <Incident id="R5-D039-I02" Severity="Medium"/>
+        <Incident id="R5-D039-I03" Severity="High"/>
+        <Incident id="R5-D039-I04" Severity="Low"/>
+        <Incident id="R5-D039-I05" Severity="Medium"/>
+        <Incident id="R5-D039-I06" Severity="High"/>
+      </Incidents>
+    </Device>
+    <Device id="R5-D040">
+      <Manufacturer>Schneider Electric</Manufacturer>
+      <Type>CapacitorBank</Type>
+      <Incidents>
+        <Incident id="R5-D040-I01" Severity="Medium"/>
+        <Incident id="R5-D040-I02" Severity="High"/>
+        <Incident id="R5-D040-I03" Severity="Low"/>
+        <Incident id="R5-D040-I04" Severity="Medium"/>
+        <Incident id="R5-D040-I05" Severity="High"/>
+        <Incident id="R5-D040-I06" Severity="Low"/>
+      </Incidents>
+    </Device>
+  </Region>
+</Regions>
